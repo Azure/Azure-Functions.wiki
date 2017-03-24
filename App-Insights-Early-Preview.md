@@ -13,7 +13,7 @@ When you report an issue, especially on GitHub, please be sure to include:
  - Mention you’re using the preview version
  - Description of the issue
  - Provide a Function App name and any specific Functions you had issues with
-    - If you’d rather not share these publically, please send me an email (chrande@microsoft.com) with the names and link to the issue.
+    - If you’d rather not share these publicly, please send me an email (chrande@microsoft.com) with the names and link to the issue.
  - Provide a timestamp (include time zone, UTC preferred)
  - Any error messages
  - Repro + function.json 

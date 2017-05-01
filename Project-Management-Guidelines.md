@@ -2,7 +2,7 @@
 
 Issues are triaged by being labeled with the ["triaged" label](https://github.com/Azure/Azure-Functions/labels/triaged).
 
-The triage process will involve looking at unlabeled items and categorizing them.
+The triage process will involve looking at unlabeled items and categorizing them. This is the link for untriaged items: https://github.com/Azure/Azure-Functions/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20-label%3Atriaged%20
 
 1. For Docs issues, we'll triage priority then
 2. For questions, we label question and assign the current forum on-call engineer.

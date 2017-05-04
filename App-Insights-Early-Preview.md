@@ -4,7 +4,7 @@ This guide will provide some instructions on how to get started with turning on 
 
 We’re looking forward to working with as many folks as possible as part of this preview! From Brett, myself, and the rest of the Functions team, a big hearty thanks for your time and insight.
 
-⚠️ 🚧 This is a early preview feature and WILL have breaking changes before we GA it. Do not use this in your production apps, even if you're a risk taker. A more robust version will be available in about a month. 🚧 ⚠️ 
+⚠️ 🚧 This is a preview feature and may have breaking changes before we GA it. Use this in production with caution. We don't expect any API breaking changes (maybe data changes), but we are not yet 100% sure. 🚧 ⚠️ 
 
 # Providing feedback
 
@@ -20,12 +20,6 @@ When you report an issue, especially on GitHub, please be sure to include:
 
 If you’re just providing general feedback, you don’t need to give us Function App name/error messages, but please do be as descriptive of what you think should be improved and why you think it should be that way.
 
-# Words of caution
-
-Do NOT use this on a production application. There are many things that could break and we may revoke the preview version entirely for any reason, without notice. We’ll do our best to communicate what’s going on, but don’t bet your business on it.
-
-This is an open source project and the preview has no restrictions on who can use it, so there no restrictions on blogging/sharing this, but given that it’s just an initial preview and may change dramatically, be sure that if you do share this, that you provide a similar warning of caution on the early stages this preview is in.
-
 # Getting started
 
 It’s fairly simple to get started – there is just two steps.
@@ -34,8 +28,6 @@ It’s fairly simple to get started – there is just two steps.
    2. Grab the instrumentation key
 2. Update your Function App’s settings
    1. Add App Setting – APPINSIGHTS_INSTRUMENTATIONKEY = {Instrumentation Key}
-   2. Set the FUNCTIONS_EXTENSION_VERSION = beta 
-      - (it normally is set to ~1)
 
 Once you’ve done this, your App should start automatically sending information on your Function App to Application Insights, without any code changes.
 

@@ -115,18 +115,26 @@ TBD SAMPLE QUERIES/SCENARIOS
 The Azure Functions logger emits all log with a specific category name. This category name can be used to fine-tune the amount of logging that comes from various parts of the Functions host and from Functions themselves. This category filtering is configured by adding a “logging” property to the JSON in the function application’s host.json file with the desired configuration:
 
 ```JSON
-"logger": {
-  "categoryFilter": {
-    "defaultLevel": "Information",
-    "categoryLevels": {
-      "Host.Results": "Error",
-      "Function": "Error",
-      "Host.Aggregator": "Information"
+{
+  "logger": {
+    "categoryFilter": {
+      "defaultLevel": "Information",
+      "categoryLevels": {
+        "Host.Results": "Error",
+        "Function": "Error",
+        "Host.Aggregator": "Information"
+      }
+    },
+    "aggregator": {
+      "batchSize": 1000,
+      "flushTimeout": "00:30:00"
     }
   },
-  "aggregator": {
-    "batchSize": 1000,
-    "flushTimeout": "00:30:00"
+  "applicationInsights": {
+    "sampling": {
+      "isEnabled": true,
+      "maxTelemetryItemsPerSecond" : 5
+    }
   }
 }
 ```

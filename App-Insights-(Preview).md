@@ -119,7 +119,7 @@ The Azure Functions logger emits all log with a specific category name. This cat
     },
     "aggregator": {
       "batchSize": 1000,
-      "flushTimeout": "00:30:00"
+      "flushTimeout": "00:00:30"
     }
   },
   "applicationInsights": {

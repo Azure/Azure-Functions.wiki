@@ -10,7 +10,6 @@ We’re looking forward to working with as many folks as possible as part of thi
 
 Please provide feedback early and often. You can provide feedback in the format you prefer, but when in doubt, use GitHub.
 When you report an issue, especially on GitHub, please be sure to include:
- - Mention you’re using the preview version
  - Description of the issue
  - Provide a Function App name and any specific Functions you had issues with
     - If you’d rather not share these publicly, please send me an email (chrande@microsoft.com) with the names and link to the issue.

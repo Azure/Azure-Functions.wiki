@@ -220,4 +220,4 @@ https://github.com/christopheranderson/azure-functions-app-insights-sample/blob/
 
 # Known issues
  - Dependencies don’t show up automatically
- - Cold start times are really bad (this is because we’ve not optimized this build, so it’s got very slow cold start and some runtime perf issues)
+ - Default logging levels are probably too verbose - for example if you're on a MSDN subscription you'll hit your data cap for App Insights very quickly.

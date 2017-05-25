@@ -1,6 +1,6 @@
 # Welcome!
 
-This guide will provide some instructions on how to get started with turning on Application Insights integration with Azure Functions. The goal of this initial preview is to do your utmost to test, explore, and break the new experiences prior to the wider preview we’ll do later in April. There will be things that are slower, bad, or broken. That’s good! The spirit of this is to catch things early so we can mature the feature faster. Please be a good citizen and report any and every issue, quirk, or headache you find!
+This guide will provide some instructions on how to get started with turning on Application Insights integration with Azure Functions. The goal of this initial preview is to do your utmost to test and explore - there will be things that are slower, bad, or broken. That’s good! The spirit of this is to catch things early so we can mature the feature faster. Please be a good citizen and report any and every issue, quirk, or headache you find!
 
 We’re looking forward to working with as many folks as possible as part of this preview! From Brett, myself, and the rest of the Functions team, a big hearty thanks for your time and insight.
 

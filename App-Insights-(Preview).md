@@ -21,7 +21,8 @@ If you’re just providing general feedback, you don’t need to give us Functio
 
 # Getting started
 
-It’s fairly simple to get started – there is just two steps.
+If you're making a new function app, all you have to do is check the box to add App Insights and we'll do the rest. If you have an existing function app the process is still very easy:
+
 1. Create an Application Insights instance. 
    1. Application type should be set to General
    2. Grab the instrumentation key

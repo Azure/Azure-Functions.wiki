@@ -7,3 +7,4 @@ Here's a list of samples/demos/presentations related to Azure Functions. If you 
 - [Bot-sample w/ Azure Functions](https://github.com/vjrantal/bot-sample) [by Ville Rantala](https://github.com/vjrantal)
 - [Precompiled Function Template by @logischdenker](https://github.com/logischdenker/AzurePrecompiledFunctionTemplate)
 - [CoderCards - Cognitive Services trading card generator by Donna Malayeri](https://github.com/lindydonna/CoderCardsv2)
+- [Media Services: Integrating Azure Media Services with Azure Functions and Logic Apps](https://github.com/Azure-Samples/media-services-dotnet-functions-integration)

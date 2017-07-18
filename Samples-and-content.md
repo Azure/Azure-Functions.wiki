@@ -1,6 +1,6 @@
 Welcome to the Azure Functions Readiness wiki! You will find links to demos, scripts and session content for all your presentation needs on Azure Functions.
 
-**Demos:**
+# **Demos:**
 
 ## `Coder Cards` - by [Donna Malayeri](https://github.com/lindydonna)  
 Azure Functions sample that generates trading cards from people's faces. It uses Microsoft Cognitive Services to determine the predominant emotion and chooses a card back based on that.   

@@ -1,49 +1,38 @@
 Welcome to the Azure Functions Readiness wiki! You will find links to demos, scripts and session content for all your presentation needs on Azure Functions.
 
-# **Demos:**
+## Samples and Demos
 
-## `Coder Cards` - by [Donna Malayeri](https://github.com/lindydonna)  
+- [Coder Cards](https://aka.ms/CoderCards) by [Donna Malayeri](https://github.com/lindydonna)  
 Azure Functions sample that generates trading cards from people's faces. It uses Microsoft Cognitive Services to determine the predominant emotion and chooses a card back based on that.   
 https://aka.ms/CoderCards  
   
-## `Proxies SPA app` - by [Donna Malayeri](https://github.com/lindydonna)  
+- [Proxies SPA app](https://github.com/Azure-Samples/functions-js-spa) by [Donna Malayeri](https://github.com/lindydonna)  
 Azure Functions sample that hosts a SPA in Azure Storage and uses proxies to change page content.  
 https://github.com/Azure-Samples/functions-js-spa
 
   
-## `Tug-Of-War` - by [Joe Raio](https://github.com/joescars)  
-Azure Functions Interactive Tug of War Game. Great demo project to learn Azure Functions and how to use proxies.  
-https://github.com/joescars/TugOfWar-FunctionsDemo
-  
+- [Tug-Of-War](https://github.com/joescars/TugOfWar-FunctionsDemo) by [Joe Raio](https://github.com/joescars)  
+Azure Functions Interactive Tug of War Game. Great demo project to learn Azure Functions and how to use proxies.    
 
-## `Functions Customer Reviews` - by [Thiago Almeida](https://github.com/nzthiago)  
-This sample showcases the Azure Functions tooling for Visual Studio 2017. It has a website where customers submit reviews, stored in Azure storage blobs and CosmosDB; and an Azure Function for automated moderation of customer reviews using Microsoft Cognitive Services. It uses an Azure storage queue to decouple the website from the function.   
-https://github.com/Azure-Samples/functions-customer-reviews  
+- [Functions Customer Reviews](https://github.com/Azure-Samples/functions-customer-reviews) by [Thiago Almeida](https://github.com/nzthiago)  
+This sample showcases the Azure Functions tooling for Visual Studio 2017. It has a website where customers submit reviews, stored in Azure storage blobs and CosmosDB; and an Azure Function for automated moderation of customer reviews using Microsoft Cognitive Services. It uses an Azure storage queue to decouple the website from the function.    
   
-  
-## `Media services integration with Azure Functions and Logic Apps` - by [John Deutscher](https://github.com/johndeu)  
+- [Media services integration with Azure Functions and Logic Apps](https://github.com/Azure-Samples/media-services-dotnet-functions-integration) by [John Deutscher](https://github.com/johndeu)  
 Sample Azure Functions for use with Azure Media Services. Ingest from Azure Blobs, encode and output to Azure Blobs, monitor encoding progress, and use WebHooks or Queues to hook into the workflow.
-https://github.com/Azure-Samples/media-services-dotnet-functions-integration
-  
-  
-## `Azure Functions Proxies demo` - [Matthew Henderson](https://github.com/mattchenderson)
+    
+- [Azure Functions Proxies demo](https://github.com/Azure/azure-functions-training/blob/master/docs/azure-functions-proxies.md) by [Matthew Henderson](https://github.com/mattchenderson)
 This a demo script for introducing an audience to Azure Functions Proxies (currently in public preview). The demo assumes familiarity with Azure Functions. It covers the basics of starting with proxies, as well as some best practices and advanced configuration options.
-https://github.com/Azure/azure-functions-training/blob/master/docs/azure-functions-proxies.md
 
-## `Reddit Poller` - by [Isaac Levin](https://github.com/isaac2004)  
+- [Reddit Poller](https://github.com/isaac2004/RedditPoller) by [Isaac Levin](https://github.com/isaac2004)  
 POC on Azure Function to "Scrape Reddit" for new posts and email them with SendGrid  
-https://github.com/isaac2004/RedditPoller
   
-  
-  
+## Slides
 
-# **Content:**
+- Functions Intro - short - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pptx?st=2017-07-06T12%3A47%3A00Z&se=2027-07-08T12%3A47%3A00Z&sp=r&sv=2015-12-11&sr=b&sig=QXqh35jSRHMVZRu0%2FGH0Eq54e3j7drnHfraFKYOKxYc%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pdf?st=2017-07-07T08%3A02%3A00Z&se=2027-07-09T08%3A02%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=8GS1vuC144rYPEU5Yw5uJkBg4c3tUZ10IwphqkvV3Mc%3D)
 
-Functions Intro - short - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pptx?st=2017-07-06T12%3A47%3A00Z&se=2027-07-08T12%3A47%3A00Z&sp=r&sv=2015-12-11&sr=b&sig=QXqh35jSRHMVZRu0%2FGH0Eq54e3j7drnHfraFKYOKxYc%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pdf?st=2017-07-07T08%3A02%3A00Z&se=2027-07-09T08%3A02%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=8GS1vuC144rYPEU5Yw5uJkBg4c3tUZ10IwphqkvV3Mc%3D)
-
-Serverless Overview - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Serverless%20Overview.pptx?st=2017-07-06T12%3A47%3A00Z&se=2027-07-08T12%3A47%3A00Z&sp=r&sv=2015-12-11&sr=b&sig=wIyMQBMDlwLrLkjBzspQLIGe7kM2CFSrv5q37Oq8iGI%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Serverless%20Overview.pdf?st=2017-07-07T08%3A02%3A00Z&se=2027-07-09T08%3A02%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=JblW5rKWRfmvvnRwJLJm8%2F0Qj%2Bq%2BecdkU5PmM6sG2Os%3D)  
+- Serverless Overview - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Serverless%20Overview.pptx?st=2017-07-06T12%3A47%3A00Z&se=2027-07-08T12%3A47%3A00Z&sp=r&sv=2015-12-11&sr=b&sig=wIyMQBMDlwLrLkjBzspQLIGe7kM2CFSrv5q37Oq8iGI%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Serverless%20Overview.pdf?st=2017-07-07T08%3A02%3A00Z&se=2027-07-09T08%3A02%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=JblW5rKWRfmvvnRwJLJm8%2F0Qj%2Bq%2BecdkU5PmM6sG2Os%3D)  
   
-Azure Functions Proxies - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Azure%20Functions%20Proxies.pptx?st=2017-07-11T07%3A01%3A00Z&se=2027-07-13T07%3A01%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=0KIWOZWUnV2AWNJAsm3gUi6xsgYRFyswI9pIZOdNXCg%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Azure%20Functions%20Proxies.pdf?st=2017-07-11T07%3A01%3A00Z&se=2027-07-13T07%3A01%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=A3Z%2Bb4qcsVBn6TJ%2Fnzw2JHanT0wiWlM3vSPs37BwaK4%3D)  
+- Azure Functions Proxies - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Azure%20Functions%20Proxies.pptx?st=2017-07-11T07%3A01%3A00Z&se=2027-07-13T07%3A01%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=0KIWOZWUnV2AWNJAsm3gUi6xsgYRFyswI9pIZOdNXCg%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Azure%20Functions%20Proxies.pdf?st=2017-07-11T07%3A01%3A00Z&se=2027-07-13T07%3A01%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=A3Z%2Bb4qcsVBn6TJ%2Fnzw2JHanT0wiWlM3vSPs37BwaK4%3D)  
   
 Durable Functions (MVP) - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Durable%20Functions%20-%20MVP.pptx?st=2017-07-18T08%3A17%3A00Z&se=2027-07-20T08%3A17%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=AMnOYd1%2FYlsQxtygbj8RNWJy1vTr2yLshcgB9cjzdkk%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Durable%20Functions%20-%20MVP.pdf?st=2017-07-18T08%3A17%3A00Z&se=2027-07-20T08%3A17%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=y4Bgdi3TB3jbwXM8k%2BFMzsjzFJhpIt%2FYnPQGP4CJ64I%3D)
 

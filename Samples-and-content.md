@@ -37,7 +37,7 @@ https://github.com/isaac2004/RedditPoller
   
   
 
-**Content:**
+# **Content:**
 
 Functions Intro - short - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pptx?st=2017-07-06T12%3A47%3A00Z&se=2027-07-08T12%3A47%3A00Z&sp=r&sv=2015-12-11&sr=b&sig=QXqh35jSRHMVZRu0%2FGH0Eq54e3j7drnHfraFKYOKxYc%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pdf?st=2017-07-07T08%3A02%3A00Z&se=2027-07-09T08%3A02%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=8GS1vuC144rYPEU5Yw5uJkBg4c3tUZ10IwphqkvV3Mc%3D)
 

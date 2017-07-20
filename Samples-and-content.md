@@ -26,6 +26,11 @@ This a demo script for introducing an audience to Azure Functions Proxies (curre
 - [Reddit Poller](https://github.com/isaac2004/RedditPoller) by [Isaac Levin](https://github.com/isaac2004)  
 POC on Azure Function to "Scrape Reddit" for new posts and email them with SendGrid  
   
+-  [Functions Voting App](https://github.com/tyconsulting/AzureFunctionVotingAppDemo) - by [Tao Yang](https://github.com/tyconsulting)  
+A voting app demo using Azure Functions, SQL, Key Vault and Power BI  
+https://github.com/tyconsulting/AzureFunctionVotingAppDemo  
+
+  
 ## Slides
 
 - Functions Intro - short - [PPT](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pptx?st=2017-07-06T12%3A47%3A00Z&se=2027-07-08T12%3A47%3A00Z&sp=r&sv=2015-12-11&sr=b&sig=QXqh35jSRHMVZRu0%2FGH0Eq54e3j7drnHfraFKYOKxYc%3D), [PDF](https://functionsreadiness.blob.core.windows.net/functionsreadiness/Functions%20Intro%20-%20short.pdf?st=2017-07-07T08%3A02%3A00Z&se=2027-07-09T08%3A02%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=8GS1vuC144rYPEU5Yw5uJkBg4c3tUZ10IwphqkvV3Mc%3D)

@@ -20,7 +20,7 @@ This sample showcases the Azure Functions tooling for Visual Studio 2017. It has
 - [Media services integration with Azure Functions and Logic Apps](https://github.com/Azure-Samples/media-services-dotnet-functions-integration) by [John Deutscher](https://github.com/johndeu)  
 Sample Azure Functions for use with Azure Media Services. Ingest from Azure Blobs, encode and output to Azure Blobs, monitor encoding progress, and use WebHooks or Queues to hook into the workflow.
     
-- [Azure Functions Proxies demo](https://github.com/Azure/azure-functions-training/blob/master/docs/azure-functions-proxies.md) by [Matthew Henderson](https://github.com/mattchenderson)
+- [Azure Functions Proxies demo](https://github.com/mattchenderson/azure-functions-proxies-intro) by [Matthew Henderson](https://github.com/mattchenderson)
 This a demo script for introducing an audience to Azure Functions Proxies (currently in public preview). The demo assumes familiarity with Azure Functions. It covers the basics of starting with proxies, as well as some best practices and advanced configuration options.
 
 - [Reddit Poller](https://github.com/isaac2004/RedditPoller) by [Isaac Levin](https://github.com/isaac2004)  

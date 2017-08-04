@@ -163,8 +163,8 @@ using System.Net;
 using Microsoft.ApplicationInsights;
 using Microsoft.ApplicationInsights.Extensibility;
 
-private static TelemetryClient telemetry = new TelemetryClient();
 private static string key = TelemetryConfiguration.Active.InstrumentationKey = System.Environment.GetEnvironmentVariable("APPINSIGHTS_INSTRUMENTATIONKEY", EnvironmentVariableTarget.Process);
+private static TelemetryClient telemetry = new TelemetryClient() { InstrumentationKey = key };
 
 public static async Task<HttpResponseMessage> Run(HttpRequestMessage req, ExecutionContext context, TraceWriter log)
 {

@@ -12,7 +12,10 @@ https://github.com/Azure-Samples/functions-js-spa
 
   
 - [Tug-Of-War](https://github.com/joescars/TugOfWar-FunctionsDemo) by [Joe Raio](https://github.com/joescars)  
-Azure Functions Interactive Tug of War Game. Great demo project to learn Azure Functions and how to use proxies.    
+Azure Functions Interactive Tug of War Game. Great demo project to learn Azure Functions and how to use proxies.   
+  
+- [Visual Studio to create and run Azure Functions](https://github.com/justcla/AzureFunctionsDemo) by [Justin Clareburt](https://github.com/justcla)  
+Walk-through which hows how to use Visual Studio to create and run an Azure Functions project. Demonstrates triggers, configuration and local debugging from VS.
 
 - [Functions Customer Reviews](https://github.com/Azure-Samples/functions-customer-reviews) by [Thiago Almeida](https://github.com/nzthiago)  
 This sample showcases the Azure Functions tooling for Visual Studio 2017. It has a website where customers submit reviews, stored in Azure storage blobs and CosmosDB; and an Azure Function for automated moderation of customer reviews using Microsoft Cognitive Services. It uses an Azure storage queue to decouple the website from the function.    

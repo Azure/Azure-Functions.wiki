@@ -3,7 +3,8 @@ Welcome to the Azure Functions Readiness wiki! You will find links to demos, scr
 ## Samples and Demos
 
 - [Photo Mosaic](https://github.com/Azure-Samples/functions-dotnet-photo-mosaic) by [Donna Malayeri](https://github.com/lindydonna)  
-Azure Functions sample that uses Cognitive Services Custom Vision Service to generate a photo mosaic from an input image. Try it out at https://aka.ms/photo-mosaic
+Azure Functions sample that uses Cognitive Services Custom Vision Service to generate a photo mosaic from an input image. Try it out at https://aka.ms/photo-mosaic.
+https://github.com/Azure-Samples/functions-dotnet-photo-mosaic
 
 - [Coder Cards](https://aka.ms/CoderCards) by [Donna Malayeri](https://github.com/lindydonna)  
 Azure Functions sample that generates trading cards from people's faces. It uses Microsoft Cognitive Services to determine the predominant emotion and chooses a card back based on that.   

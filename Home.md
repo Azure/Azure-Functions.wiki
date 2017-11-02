@@ -60,6 +60,7 @@ Documentation
  - [Azure Functions sample: azure services](https://azure.microsoft.com/en-us/documentation/articles/functions-create-an-azure-connected-function/)
  - [Testing an Azure Function](https://azure.microsoft.com/en-us/documentation/articles/functions-test-a-function/)
  - [Scaling a Function](https://azure.microsoft.com/en-us/documentation/articles/functions-scale/)
+ - [[Language support]]
  - [Building the Azure Functions runtime locally](https://github.com/Azure/azure-webjobs-sdk-script/wiki)
  
  

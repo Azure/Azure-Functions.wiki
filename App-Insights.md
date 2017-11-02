@@ -1,23 +1,6 @@
 # Welcome!
 
-This guide will provide some instructions on how to get started with turning on Application Insights integration with Azure Functions. The goal of this initial preview is to do your utmost to test and explore - there will be things that are slower, bad, or broken. That’s good! The spirit of this is to catch things early so we can mature the feature faster. Please be a good citizen and report any and every issue, quirk, or headache you find!
-
-We’re looking forward to working with as many folks as possible as part of this preview! From Brett, myself, and the rest of the Functions team, a big hearty thanks for your time and insight.
-
-⚠️ 🚧 This is a preview feature and may have breaking changes before we GA it. Use this in production with caution. We don't expect any API breaking changes (maybe data changes), but we are not yet 100% sure. 🚧 ⚠️ 
-
-# Providing feedback
-
-Please provide feedback early and often. You can provide feedback in the format you prefer, but when in doubt, use GitHub.
-When you report an issue, especially on GitHub, please be sure to include:
- - Description of the issue
- - Provide a Function App name and any specific Functions you had issues with
-    - If you’d rather not share these publicly, please send me an email (chrande@microsoft.com) with the names and link to the issue.
- - Provide a timestamp (include time zone, UTC preferred)
- - Any error messages
- - Repro + function.json 
-
-If you’re just providing general feedback, you don’t need to give us Function App name/error messages, but please do be as descriptive of what you think should be improved and why you think it should be that way.
+This guide will provide some instructions on how to get started with turning on Application Insights integration with Azure Functions. 
 
 # Getting started
 

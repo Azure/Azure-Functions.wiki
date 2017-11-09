@@ -28,6 +28,8 @@ It works the same way as Python, so the same comment applies.
 
 The experimental support uses PowerShell 4.0, which is what is available on the VM today. There is no current plan to upgrade PowerShell, though this could happen in some future.
 
+You should consider [Azure Automation](https://azure.microsoft.com/en-us/services/automation/), which has full support for running PowerShell scripts in Azure.
+
 ## Functions Runtime v2 (Preview)
 
 The v2 runtime Preview was announced [here](https://blogs.msdn.microsoft.com/appserviceteam/2017/09/25/develop-azure-functions-on-any-platform/), and adds cross platform support. This is where most of the investments are happening going forward.

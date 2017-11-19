@@ -1,3 +1,5 @@
+**Please see https://docs.microsoft.com/en-us/azure/azure-functions/supported-languages for the official documentation on this topic.**
+
 This article explains the level of language support in the two versions of the Functions Runtime.
 
 ## Functions Runtime v1 (GA)

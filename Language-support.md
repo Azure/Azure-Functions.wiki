@@ -44,7 +44,7 @@ The whole v2 runtime is currently in Preview, so all the languages it supports s
 
 We have chosen not to bring those forward to v2 in the form that they're currently in. The main reason for this is that we want to take the time to support them correctly.
 
-We definitely have Python on our radar, and once we do it, it will work using the same architecture as JavaScript, and will be completely different from the experimental support that's in v1. We don't have an ETA to share at this time, but it is definitely planned.
+We definitely have Python on our radar, and once we do it, it will work using the same architecture as JavaScript, and will be completely different from the experimental support that's in v1. We don't have an ETA to share at this time, but it is definitely planned. Please fill out this [survey](https://microsoft.qualtrics.com/jfe/form/SV_3OYZvwEglbDG925) to help us define priorities.
 
 As for PHP and PowerShell, we don't yet have clear plans for supporting them in v2, but this could happen at a later time.
 

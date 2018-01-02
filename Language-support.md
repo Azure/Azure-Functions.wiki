@@ -28,7 +28,7 @@ It works the same way as Python, so the same comment applies.
 
 ### PowerShell
 
-The experimental support uses PowerShell 5.0 (it was 4.0 until 12/2017). This could change in the future, and may come with some breaking changes.
+The experimental support uses PowerShell 5.1 (it was 4.0 until 12/2017). This could change in the future, and may come with some breaking changes.
 
 For production use, you should consider [Azure Automation](https://azure.microsoft.com/en-us/services/automation/) instead, which has full support for running PowerShell scripts in Azure.
 

@@ -1,4 +1,4 @@
-Triage Queries
+### Triage Queries
 
 * [Runtime issues with no milestone][runtime]
   * [WebJobs SDK issues with no milestone][webjobs]
@@ -6,6 +6,16 @@ Triage Queries
 * [Binding extension issues with no milestone][binding]
 * [Tooling issues with no milestone][tooling]
 * [Meta repo issues with no milestone][meta]
+
+### Milestone Cheat Sheet
+
+_Please note that these are general guidelines across Azure Functions related repos but do not necessarily apply universally._
+
+* **Sprint X** - An engineer intends to work on the issue during the specified sprint (look at the milestone start/end date). This does not indicate a completion date.
+* **Backlog** - The issue has been prioritized and warrants attention but is not yet assigned to a sprint
+* **Triaged** - The issue represents a valid work item, but prioritization is pending
+* **Unknown** - The issue represents a valid feature request / bug / etc for which there is no plan to address. Community participation on such issues may result in increased priority and the issue moving out of the milestone.
+
 
 [runtime]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-webjobs-sdk+repo%3Aazure%2Fazure-webjobs-sdk-script+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-webjobs-sdk-templates+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure-functions-nodejs-worker
 

@@ -15,7 +15,7 @@ _Please note that these are general guidelines across Azure Functions related re
 * **Backlog** - The issue has been prioritized and warrants attention but is not yet assigned to a sprint
 * **Sprint X** - An engineer intends to work on the issue during the specified sprint (look at the milestone start/end date). This does not indicate a completion date.
 * **Unknown** - The issue represents a valid feature request / bug / etc for which there is no plan to address. Community participation on such issues may result in increased priority and the issue moving out of the milestone.
-
+* **Active Questions** - Some conversation and/or investigation is required to determine whether there is a product bug.
 
 [runtime]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-webjobs-sdk+repo%3Aazure%2Fazure-webjobs-sdk-script+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-webjobs-sdk-templates+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure-functions-nodejs-worker
 

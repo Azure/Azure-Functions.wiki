@@ -11,9 +11,9 @@
 
 _Please note that these are general guidelines across Azure Functions related repos but do not necessarily apply universally._
 
-* **Sprint X** - An engineer intends to work on the issue during the specified sprint (look at the milestone start/end date). This does not indicate a completion date.
-* **Backlog** - The issue has been prioritized and warrants attention but is not yet assigned to a sprint
 * **Triaged** - The issue represents a valid work item, but prioritization is pending
+* **Backlog** - The issue has been prioritized and warrants attention but is not yet assigned to a sprint
+* **Sprint X** - An engineer intends to work on the issue during the specified sprint (look at the milestone start/end date). This does not indicate a completion date.
 * **Unknown** - The issue represents a valid feature request / bug / etc for which there is no plan to address. Community participation on such issues may result in increased priority and the issue moving out of the milestone.
 
 

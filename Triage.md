@@ -7,6 +7,10 @@
 * [Tooling issues with no milestone][tooling]
 * [Meta repo issues with no milestone][meta]
 
+### Planning Queries
+
+* [Triaged runtime issues with no sprint allocation][runtimetriaged]
+
 ### Milestone Cheat Sheet
 
 _Please note that these are general guidelines across Azure Functions related repos but do not necessarily apply universally._
@@ -28,3 +32,5 @@ _Please note that these are general guidelines across Azure Functions related re
 [tooling]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions-cli+repo%3Aazure%2Fazure-functions-vs-build-sdk
 
 [meta]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions
+
+[runtimetriaged]:https://github.com/issues?page=2&q=is%3Aopen+is%3Aissue+milestone%3ATriaged+repo%3Aazure%2Fazure-webjobs-sdk+repo%3Aazure%2Fazure-functions-host+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-functions-templates+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure-functions-nodejs-worker&utf8=%E2%9C%93

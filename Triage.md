@@ -29,7 +29,7 @@ _Please note that these are general guidelines across Azure Functions related re
 
 [binding]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-functions-durable-extension+repo%3Aazure%2Fazure-functions-eventgrid-extension+repo%3Aazure%2Fazure-functions-microsoftgraph-extension+repo%3Aazure%2Fazure-functions-iothub-extension+repo%3Aazure%2Fazure-functions-dropbox-extension+repo%3Aazure%2Fazure-functions-authtokens-extension
 
-[tooling]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions-cli+repo%3Aazure%2Fazure-functions-vs-build-sdk
+[tooling]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions-core-tools+repo%3Aazure%2Fazure-functions-vs-build-sdk
 
 [meta]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions
 

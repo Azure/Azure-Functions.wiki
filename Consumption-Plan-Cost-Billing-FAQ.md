@@ -14,7 +14,7 @@ Yes, there is a free grant on a per subscription basis. See the [pricing page][c
 
 The [cost analysis functionality](https://docs.microsoft.com/en-us/azure/billing/billing-understand-your-bill#option-2-review-your-invoice-and-compare-with-the-usage-and-costs-in-the-azure-portal) in the Azure Portal can give you a quick overview of the cost of your functions in terms of real world currency. 
 
-*insert screenshot*
+[[/images/billing/costmanagement.PNG]]
 
 The relevant entries are:
 * Compute Requests (in 10s) - this is the `Total Executions` meter listed on the pricing page. In Azure Monitor this metric is called `Execution Count`.
@@ -30,7 +30,7 @@ Per execution cost information is not currently available. There is an open feat
 
 You can do this with the [metrics explorer](https://docs.microsoft.com/en-us/azure/monitoring-and-diagnostics/monitoring-overview-metrics#to-access-all-metrics-in-a-single-place). Here is an example of viewing `Function Execution Units`:
 
-*insert image*
+[[/images/billing/azuremetrics-executionunits.PNG]]
 
 This screen shows a total of 9.2 million `Function Execution Units` consumed in the last hour. As mentioned above, this metric is measured in MB milliseconds. To convert this to GB seconds, divide by 1,024,000. So in this case, my Function App consumed `9,200,000 / 1,024,000 = 8.98` GB seconds in the last hour.
 

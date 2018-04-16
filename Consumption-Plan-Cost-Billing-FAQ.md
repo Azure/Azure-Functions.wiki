@@ -14,7 +14,7 @@ Yes, there is a free grant on a per subscription basis. See the [pricing page][c
 
 The execution "cost" of a function is calculated by combining its memory usage with its execution time. A function that runs for longer costs more, as does a function that consumes more memory. If the amount of memory used by the function stays constant, then its a simple multiplication - e.g if your function consumed 0.5 GB for 3 seconds, then the cost is `0.5GB * 3s = 1.5 GB-seconds`. 
 
-Once you take into account that memory usage can change over time, the calculation is best described as the integral of memory usage over time.  The system does this calculation by sampling the memory usage of the process (and child processes) at regular intervals. As mentioned on the [pricing page][consumptionpricing], memory usage is rounded up to the nearest 128 MB bucket (so if your process is using 160 MB you are charged for 256 MB). This process of calculating memory usage and rounding up takes concurrency into account.
+Once you take into account that memory usage can change over time, the calculation is best described as the integral of memory usage over time.  The system does this calculation by sampling the memory usage of the process (and child processes) at regular intervals. As mentioned on the [pricing page][consumptionpricing], memory usage is rounded up to the nearest 128 MB bucket (so if your process is using 160 MB you are charged for 256 MB). This process of calculating memory usage and rounding up takes concurrency (multiple concurrent function executions in the same process) into account.
 
 ### How can I get a quick summary of my functions related costs?
 

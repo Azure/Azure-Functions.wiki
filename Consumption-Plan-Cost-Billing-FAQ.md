@@ -4,11 +4,19 @@ Users generally host Azure Functions in one of two ways, each with their own pri
 * On a dedicated [App Service plan](https://azure.microsoft.com/en-us/pricing/details/app-service/) (basic tier or higher) 
 * On the [consumption plan][consumptionpricing]
 
-This FAQ is **focused on the consumption plan**.
+The pricing details for each plan is in the links above. This FAQ is **focused on the consumption plan**.
 
 ### Can I use functions for free?
 
 Yes, there is a free grant on a per subscription basis. See the [pricing page][consumptionpricing] for the details.
+
+### What is a GB second and how is it calculated?
+
+The execution "cost" of a function is calculated by combining its memory usage with its execution time. A function that runs for longer costs more, as does a function that consumes more memory. If the amount of memory used by the function stays constant, then its a simple multiplication - e.g if your function consumed 0.5 GB for 3 seconds, then the cost is `0.5GB * 3s = 1.5 GB-seconds`. 
+
+Once you take into account that memory usage can change over time, the calculation is best described as the integral of memory usage over time.  The system does this calculation by sampling the memory usage of the process (and child processes) at regular intervals, measured using [PrivateMemorySize64](https://msdn.microsoft.com/en-us/library/system.diagnostics.process.privatememorysize64) (note that this is not the same as [working set](https://msdn.microsoft.com/en-us/library/system.diagnostics.process.workingset64)). As mentioned on the [pricing page][consumptionpricing], memory usage is rounded up to the nearest 128 MB bucket (so if your process is using 160 MB you are charged for 256 MB). 
+
+This process of sampling memory usage and rounding up to the nearest 128 MB also takes concurrency into account. For example, say the process was using 590 MB of memory and two function executions occur concurrently, each lasting for 100ms. If only one execution was occurring, the memory usage would be rounded up to 640 MB. Because two concurrent executions occurred, the memory usage for that interval is calculated as `roundUp(590 MB / 2, 128 MB) = 384 MB`. Each function is then billed at `100ms * 384 MB = 0.1s * 0.375 GB = 0.0375 GB-seconds`.
 
 ### How can I get a quick summary of my functions related costs?
 
@@ -107,6 +115,10 @@ customMetrics
 ### Am I billed for "await time" ?
 
 This question is typically asked in the context of a C# function that does an async operation and waits for the result, e.g. `await Task.Delay(1000)` or `await client.GetAsync("http://google.com")`. The answer is yes - the GB second calculation is based on the start and end time of the function and the memory usage over that period. What actually happens over that time in terms of CPU activity is not factored into the calculation.
+
+### Am I billed for input/output bindings?
+
+Yes. For example, if your function uses an output binding to write a message to an azure storage queue, your execution time includes the time taken to write the message to the queue and is included in the calculation of the function cost.
 
 ### Why is my execution count showing as zero for apps in an app service plan?
 

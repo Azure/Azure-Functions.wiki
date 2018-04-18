@@ -114,6 +114,8 @@ customMetrics
 
 This question is typically asked in the context of a C# function that does an async operation and waits for the result, e.g. `await Task.Delay(1000)` or `await client.GetAsync("http://google.com")`. The answer is yes - the GB second calculation is based on the start and end time of the function and the memory usage over that period. What actually happens over that time in terms of CPU activity is not factored into the calculation.
 
+One exception to this rule is if you are using durable functions. You are not billed for time spent at awaits in orchestrator fucntions.
+
 ### Am I billed for input/output bindings?
 
 Yes. For example, if your function uses an output binding to write a message to an azure storage queue, your execution time includes the time taken to write the message to the queue and is included in the calculation of the function cost.

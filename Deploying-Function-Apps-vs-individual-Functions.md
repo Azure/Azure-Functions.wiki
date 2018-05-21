@@ -2,6 +2,7 @@ In most scenarios, the unit of deployment should be the Function App, and not in
 
 - **zipdeploy**: simple API that works from any client. See details [here](https://docs.microsoft.com/en-us/azure/app-service/app-service-deploy-zip).
 - **msdeploy** (aka WebDeploy): this is what VS typically uses. The drawback is that it only works from Windows clients, so zipdeploy is generally preferred.
+- **ARM template**: you can use the msdeploy ARM provider to do this. Sample [here](https://github.com/davidebbo/AzureWebsitesSamples/blob/master/ARMTemplates/FunctionsWebDeploy.json)
 - **git**: you can deploy either by pushing directly to a git endpoint, or by connecting it to a GitHub (or other) repo.
 - **VSTS CI/CD pipeline**: see [here](https://blogs.msdn.microsoft.com/visualstudioalmrangers/2017/10/04/azure-function-ci-cd-devops-pipeline/) for more info.
 

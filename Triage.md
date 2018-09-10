@@ -14,8 +14,6 @@
 ### Functions V2 GA Queries
 * [Must haves][functions-v2-GA-musthave]
 * [Should haves][functions-v2-GA-shouldhave]
-* [Nice to haves][functions-v2-GA-nicetohave]
-* [Triage pending][functions-v2-GA-triagepending]
 
 ### Milestone Cheat Sheet
 

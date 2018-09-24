@@ -104,3 +104,7 @@ As noted in the prerequisites please enable the Azure Functions Linux Consumptio
 ```
 
 Follow [VS Code instructions here](https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-vs-code) to create a new project from the Azure Functions extension, add functions, run locally, and publish from the Azure Functions extension. 
+
+# Create a Linux Consumption preview function app in the Azure portal
+
+Use the [aka.ms/functions-consumptionlinux-portal](http://aka.ms/functions-consumptionlinux-portal) link to access the Azure portal and activate the preview experience. As part of new serverless function app creation select Linux as the hosting platform and also select the Consumption option. For the early preview timeframe you will not be able to edit functions in the Azure Portal. Develop locally and deploy to the cloud via Azure Core Tools or Visual Studio Code as described in the previous sections.

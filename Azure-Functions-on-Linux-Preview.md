@@ -95,3 +95,12 @@ Deployment completed successfully.
 Syncing triggers...
 ```
 
+# Develop your Linux Consumption preview function app with Visual Studio Code
+
+As noted in the prerequisites please enable the Azure Functions Linux Consumption preview for Visual Studio Code via settings.json: 
+
+```VS Code preview
+"azureFunctions.enablePython": true  
+```
+
+Follow [VS Code instructions here](https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-vs-code) to create a new project from the Azure Functions extension, add functions, run locally, and publish from the Azure Functions extension. 

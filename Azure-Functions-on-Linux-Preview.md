@@ -32,13 +32,21 @@ To publish and run in Azure:
 
 + Install the [Azure CLI]( /cli/azure/install-azure-cli) version 2.x or later.
 
-+ Install the [Azure CLI extension for the Azure Functions Linux Consumption preview](https://functionscdn.azureedge.net/public/docs/functionapp-0.0.1-py2.py3-none-any.whl) 
++ Install the [Azure CLI extension for the Azure Functions Linux Consumption preview](https://functionscdn.azureedge.net/public/docs/functionapp-0.0.2-py2.py3-none-any.whl) 
 
-```azurecli
+```bash
 az login
 az account set -s 'subscription name or ID'
 az extension add --source <path to the Azure CLI extension whl file saved locally>
+
+# If you had already have an older version of the extension you can check by doing 
+az extension list
+
+# Current version is 0.0.2. To update do
+az extension remove -n functionapp
+az extension add --source <path to the Azure CLI extension whl file saved locally>
 ```
+
 **or**
 
 + Install the last Visual Studio Code and the latest Visual Studio Code Azure Functions extension

@@ -23,7 +23,7 @@ The deployment mechanism depends on the hosting option and not all mechanisms ar
 | `curl -XPOST --binary-data /ZipDeploy` | ✅ | ✅ | ✅ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-V2-hosting-options#3--curl--xpost---binary-data-zipdeploy) |
 | Docker Container | ❌ | ❌ | ✅ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-V2-hosting-options#4--docker-container) |
 
-_**†** Windows supports Azure Functions V1 and V2 applications, while Linux is V2 only_
+_**†** Windows supports Azure Functions V1 and V2 applications and deployment methods works for both. Linux is V2 only_
 
 _**‡** On Linux Consumption the App Setting is actually called `WEBSITE_RUN_FROM_ZIP`. We are in the process of renaming that to the more generic `WEBSITE_RUN_FROM_PACKAGE` as more formats will be added. However if you're deploying to Linux Consumption, that should be `WEBSITE_RUN_FROM_ZIP` for now_
 

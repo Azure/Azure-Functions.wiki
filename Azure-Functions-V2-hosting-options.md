@@ -18,10 +18,10 @@ The deployment mechanism depends on the hosting option and not all mechanisms ar
 
 | Deployment Method | Windows Dedicated† | Windows Consumption† | Linux Dedicated | Linux Consumption | Details |
 |-------------------|-------------------|---------------------|-----------------|-------------------|-----------|
-| `WEBSITE_RUN_FROM_PACKAGE` = `https://...` | ✅ | ✅ | ❌ | ✅ **‡** | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-hosting-options#1--website_run_from_package--https) |
-| `WEBSITE_RUN_FROM_PACKAGE` = `1` | ✅| ✅| ❌ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-hosting-options#2--website_run_from_package--1) |
-| `curl -XPOST --binary-data /ZipDeploy` | ✅ | ✅ | ✅ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-hosting-options#3--curl--xpost---binary-data-zipdeploy) |
-| Docker Container | ❌ | ❌ | ✅ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-hosting-options#4--docker-container) |
+| `WEBSITE_RUN_FROM_PACKAGE` = `https://...` | ✅ | ✅ | ❌ | ✅ **‡** | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-V2-hosting-options#1--website_run_from_package--https) |
+| `WEBSITE_RUN_FROM_PACKAGE` = `1` | ✅| ✅| ❌ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-V2-hosting-options#2--website_run_from_package--1) |
+| `curl -XPOST --binary-data /ZipDeploy` | ✅ | ✅ | ✅ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-V2-hosting-options#3--curl--xpost---binary-data-zipdeploy) |
+| Docker Container | ❌ | ❌ | ✅ | ❌ | [details](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-V2-hosting-options#4--docker-container) |
 
 _**†** Windows supports Azure Functions V1 and V2 applications, while Linux is V2 only_
 

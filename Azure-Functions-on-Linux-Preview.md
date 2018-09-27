@@ -1,8 +1,6 @@
 # Access the Azure Functions Linux Consumption preview 
 
-To access the Azure Functions Linux Consumption preview please email **linuxazurefunctions** at **Microsoft** dot **com** with **your Azure subscription ID**. If your would like to include any information about your use case it is definitely appreciated but not required. Here is a suggested email template. 
-
-```Hello Linux Consumption Functions, please enable the Azure Functions Linux Consumption preview for my Azure subscription ID **<your Azure subscription ID>**.```
+Anyone can access the preview without requiring a sign-up step.
 
 For the first **60 days** the Azure Functions Linux Consumption preview is **free of charge** for your serverless hosting.
 

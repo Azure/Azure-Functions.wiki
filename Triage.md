@@ -25,11 +25,11 @@ _Please note that these are general guidelines across Azure Functions related re
 * **Sprint X** - An engineer intends to work on the issue during the specified sprint (look at the milestone start/end date). This does not indicate a completion date.
 * **Unknown** - The issue represents a valid feature request / bug / etc for which there is no plan to address. Community participation on such issues may result in increased priority and the issue moving out of the milestone.
 
-[runtime]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-webjobs-sdk+repo%3Aazure%2Fazure-functions-host+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-functions-templates+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure-functions-nodejs-worker+
+[runtime]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-webjobs-sdk+repo%3Aazure%2Fazure-functions-host+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-functions-templates+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure%2Fazure-functions-nodejs-worker+repo%3Aazure%2Fazure-functions-python-worker+
 
 [webjobs]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-webjobs-sdk
 
-[language]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure-functions-nodejs-worker
+[language]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure%2Fazure-functions-nodejs-worker+repo%3Aazure%2Fazure-functions-python-worker+
 
 [binding]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-functions-durable-extension+repo%3Aazure%2Fazure-functions-eventgrid-extension+repo%3Aazure%2Fazure-functions-microsoftgraph-extension+repo%3Aazure%2Fazure-functions-iothub-extension+repo%3Aazure%2Fazure-functions-dropbox-extension+repo%3Aazure%2Fazure-functions-authtokens-extension
 

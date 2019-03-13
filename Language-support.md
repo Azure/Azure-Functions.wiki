@@ -16,12 +16,6 @@ There are also a number of languages that are experimental. The following applie
 
 Here is more detail about some of them:
 
-### Python
-
-The experimental Python support works by launching an instance of python.exe on every function invocation. This works fine when there is a low volume of calls, but it does not scale at all under load.
-
-It also has very poor support for Functions bindings, and does not allow accessing the http request object.
-
 ### PHP
 
 It works the same way as Python, so the same comment applies.
@@ -36,15 +30,13 @@ For production use, you should consider [Azure Automation](https://azure.microso
 
 The v2 runtime Preview was announced [here](https://blogs.msdn.microsoft.com/appserviceteam/2017/09/25/develop-azure-functions-on-any-platform/), and adds cross platform support. This is where most of the investments are happening going forward.
 
-It currently supports C#, JavaScript and Java. See [this post](https://azure.microsoft.com/en-us/blog/announcing-the-preview-of-java-support-for-azure-functions/) for details on the Java support.
+It currently supports Python, C#, JavaScript and Java. See [this post](https://azure.microsoft.com/en-us/blog/announcing-the-preview-of-java-support-for-azure-functions/) for details on the Java support.
 
 The whole v2 runtime is currently in Preview, so all the languages it supports should also be treated as Preview.
 
 ### What about the experimental languages that are in v1?
 
 We have chosen not to bring those forward to v2 in the form that they're currently in. The main reason for this is that we want to take the time to support them correctly.
-
-We definitely have Python on our radar, and once we do it, it will work using the same architecture as JavaScript, and will be completely different from the experimental support that's in v1. We don't have an ETA to share at this time, but it is definitely planned. Please fill out this [survey](https://microsoft.qualtrics.com/jfe/form/SV_3OYZvwEglbDG925) to help us define priorities.
 
 As for PHP and PowerShell, we don't yet have clear plans for supporting them in v2, but this could happen at a later time.
 

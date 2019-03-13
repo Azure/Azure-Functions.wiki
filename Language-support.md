@@ -28,7 +28,7 @@ The experimental support uses PowerShell 5.1 (it was 4.0 until 12/2017). This co
 
 For production use, you should consider [Azure Automation](https://azure.microsoft.com/en-us/services/automation/) instead, which has full support for running PowerShell scripts in Azure.
 
-## Functions Runtime v2 (Preview)
+## Functions Runtime v2 (GA)
 
 The v2 runtime Preview was announced [here](https://blogs.msdn.microsoft.com/appserviceteam/2017/09/25/develop-azure-functions-on-any-platform/), and adds cross platform support. This is where most of the investments are happening going forward.
 

@@ -30,9 +30,7 @@ For production use, you should consider [Azure Automation](https://azure.microso
 
 ## Functions Runtime v2 (GA)
 
-The v2 runtime Preview was announced [here](https://blogs.msdn.microsoft.com/appserviceteam/2017/09/25/develop-azure-functions-on-any-platform/), and adds cross platform support. This is where most of the investments are happening going forward.
-
-It currently supports Python, C#, JavaScript and Java. See [this post](https://azure.microsoft.com/en-us/blog/announcing-the-preview-of-java-support-for-azure-functions/) for details on the Java support.
+The v2 runtime Preview was announced [here](https://blogs.msdn.microsoft.com/appserviceteam/2017/09/25/develop-azure-functions-on-any-platform/), and adds cross platform support. This is where most of the investments are happening going forward. It currently supports Python, C#, JavaScript and Java. 
 
 ### What about the experimental languages that are in v1?
 

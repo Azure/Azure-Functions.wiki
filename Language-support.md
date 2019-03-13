@@ -18,7 +18,9 @@ Here is more detail about some of them:
 
 ### PHP
 
-It works the same way as Python, so the same comment applies.
+The experimental PHP support works by launching an instance of the process on every function invocation. This works fine when there is a low volume of calls, but it does not scale at all under load.
+
+It also has very poor support for Functions bindings, and does not allow accessing the http request object.
 
 ### PowerShell
 

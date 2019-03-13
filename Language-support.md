@@ -34,8 +34,6 @@ The v2 runtime Preview was announced [here](https://blogs.msdn.microsoft.com/app
 
 It currently supports Python, C#, JavaScript and Java. See [this post](https://azure.microsoft.com/en-us/blog/announcing-the-preview-of-java-support-for-azure-functions/) for details on the Java support.
 
-The whole v2 runtime is currently in Preview, so all the languages it supports should also be treated as Preview.
-
 ### What about the experimental languages that are in v1?
 
 We have chosen not to bring those forward to v2 in the form that they're currently in. The main reason for this is that we want to take the time to support them correctly.

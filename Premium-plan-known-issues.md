@@ -1,5 +1,4 @@
 # Known Issues
 
-* Your plan must be set to at least 2 instances.  If you set it to 1 instance, it may scale out to 2 instances automatically.
-* Your plan may scale beyond the specified maximum burst limit. This is more likely to happen if maximum burst is set > 20.
-* Your app will not buffer an always warm instance beyond your minimum plan size.
+* Only 1 and 0 pre-warmed instances will work consistently for your app.  If you set pre-warmed instance count to greater than 1 it will not work.  This is scheduled to change in May.
+* You can only set the maximum burst count to <= 20.  This is scheduled to increase later in the preview.

@@ -11,10 +11,6 @@
 
 * [Triaged runtime issues with no sprint allocation][runtimetriaged]
 
-### Functions V2 GA Queries
-* [Must haves][functions-v2-GA-musthave]
-* [Should haves][functions-v2-GA-shouldhave]
-
 ### Milestone Cheat Sheet
 
 _Please note that these are general guidelines across Azure Functions related repos but do not necessarily apply universally._

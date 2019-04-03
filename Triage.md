@@ -38,8 +38,3 @@ _Please note that these are general guidelines across Azure Functions related re
 [meta]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Amilestone+repo%3Aazure%2Fazure-functions
 
 [runtimetriaged]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3ATriaged+repo%3Aazure%2Fazure-webjobs-sdk+repo%3Aazure%2Fazure-functions-host+repo%3Aazure%2Fazure-webjobs-sdk-extensions+repo%3Aazure%2Fazure-functions-templates+repo%3Aazure%2Fazure-functions-java-worker+repo%3Aazure-functions-nodejs-worker+
-
-[functions-v2-GA-musthave]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Aazure+label%3Afunctions-v2-GA-musthave
-[functions-v2-GA-shouldhave]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Aazure+label%3Afunctions-v2-GA-shouldhave
-[functions-v2-GA-nicetohave]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Aazure+label%3Afunctions-v2-GA-nicetohave
-[functions-v2-GA-triagepending]:https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Aazure+label%3A2.0+-label%3Afunctions-v2-GA-musthave+-label%3Afunctions-v2-GA-shouldhave+-label%3Afunctions-v2-GA-nicetohave+-label%3Afunctions-v2-postGA+-milestone%3Aunknown+

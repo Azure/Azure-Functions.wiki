@@ -16,9 +16,7 @@ The triage process will involve looking at unlabeled items and categorizing them
 
 ## Docs
 
-We use a waffle board to manage the doc work: https://waffle.io/Azure/Azure-Functions?label=documentation
-
-It's reviewed every week and new work is dispatched to the various writers/PMs.
+Please provide feedback on Azure Functions documentation using the GitHub-based feedback mechanism at the bottom of each article. These documentation feedback issues are triaged continuously, and you'll receive a faster response. If your feedback is more related to Azure Functions behaviors or issues, please post your feedback in this repo.
 
 ## Questions
 

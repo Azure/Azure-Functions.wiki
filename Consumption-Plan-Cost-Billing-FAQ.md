@@ -16,6 +16,14 @@ The execution "cost" of a single function execution is calculated by combining i
 
 Once you take into account that memory usage can change over time, the calculation is best described as the integral of memory usage over time.  The system does this calculation by sampling the memory usage of the process (and child processes) at regular intervals. As mentioned on the [pricing page][consumptionpricing], memory usage is rounded up to the nearest 128 MB bucket (so if your process is using 160 MB you are charged for 256 MB). This process of calculating memory usage and rounding up takes concurrency (multiple concurrent function executions in the same process) into account.
 
+### Is CPU usage factored into the GB second calculation?
+
+Not directly. Indirectly, CPU usage can have an impact on the cost because it might impact the execution time of the function.
+
+### What is the minimum GB second cost of a function execution?
+
+To determine this we can take the minimum amount of memory (128 MB) and the minimum execution time (100ms - if a function runs for less than 100ms then the system uses an execution time of 100ms in the calculation, as mentioned on the [pricing page]) and multiply them together i.e. `0.125 GB * 0.1s = 0.0125 GB-sec`.
+
 ### How can I get a quick summary of my functions related costs?
 
 The [cost analysis functionality](https://docs.microsoft.com/en-us/azure/billing/billing-understand-your-bill#option-2-review-your-invoice-and-compare-with-the-usage-and-costs-in-the-azure-portal) in the Azure Portal can give you a quick overview of the cost of your functions in terms of real-world currency. 

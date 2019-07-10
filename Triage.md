@@ -10,6 +10,8 @@
 ### Planning Queries
 
 * [Triaged runtime issues with no sprint allocation][runtimetriaged]
+* [Triaged P1 issues](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Triaged%22+user%3AAzure+label%3AP1)
+* [Triaged P2 issues](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Triaged%22+user%3AAzure+label%3AP2)
 
 ### Milestone Cheat Sheet
 

@@ -1,8 +1,8 @@
 **Foz the FOSS FaaS Fennec Functions Fox**
 
-Fig the fox was forged in the heart of the burning mountains of the Pacific Northwest and guides Functions fans to the serverless future! 
+Foz the fox was forged in the heart of the burning mountains of the Pacific Northwest and guides Functions fans to the serverless future! 
 
-Fig is drawn by [@christina-hammer](https://github.com/christina-hammer). If you'd like a fox variant for a release, talk, event, etc. feel free to open an issue and tag both [@alexkarcher-msft](https://github.com/alexkarcher-msft) and [@christina-hammer](https://github.com/christina-hammer)
+Foz is drawn by [@christina-hammer](https://github.com/christina-hammer). If you'd like a fox variant for a release, talk, event, etc. feel free to open an issue and tag both [@alexkarcher-msft](https://github.com/alexkarcher-msft) and [@christina-hammer](https://github.com/christina-hammer)
 
 ### Plain Fox
 

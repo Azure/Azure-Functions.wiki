@@ -19,7 +19,11 @@ Foz is drawn by [@christina-hammer](https://github.com/christina-hammer). If you
 
 ### Cold Start Fox
 
-<img src="https://github.com/Azure/Azure-Functions/blob/master/Functions%20Fox/Fox%20Cold%20Start.png" width = "320" alt="Cols Start Fox">
+<img src="https://github.com/Azure/Azure-Functions/blob/master/Functions%20Fox/Fox%20Cold%20Start.png" width = "320" alt="Cold Start Fox">
+
+### Fox with Laptop
+
+<img src="https://raw.githubusercontent.com/Azure/Azure-Functions/master/Functions%20Fox/Fox%20Laptop.png" width = "320" alt="Laptop Fox">
 
 ### More foxes in the repo
 

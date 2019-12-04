@@ -7,7 +7,7 @@ BYOS enables mounting azure files share as a r/w share available to all instance
 
 The easiest way is to use the following Az CLI command
 
-az webapp config storage-account add --name <Function-App-Name> --resource-group <Resource-Group> --subscription <Subscription-Id> --custom-id <Unique-Custom-Id> --storage-type AzureFiles --account-name <Storage-Account-Name> --share-name <File-Share-Name>  --access-key <Storage-Account-AccessKey> --mount-path </path/to/mount>
+az webapp config storage-account add --name < Function-App-Name > --resource-group < Resource-Group > --subscription < Subscription-Id > --custom-id < Unique-Custom-Id > --storage-type AzureFiles --account-name < Storage-Account-Name > --share-name < File-Share-Name >  --access-key < Storage-Account-AccessKey > --mount-path </path/to/mount>
 
 #### custom-id 
  Any unique string

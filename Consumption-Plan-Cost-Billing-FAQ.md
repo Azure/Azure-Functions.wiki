@@ -1,3 +1,11 @@
+**Important Note**
+
+An up to date version of this content is now part of the official documentation:
+
+https://docs.microsoft.com/en-us/azure/azure-functions/functions-consumption-costs
+
+
+***
 ### Introduction
 
 Users generally host Azure Functions in one of three ways, each with their own pricing model:

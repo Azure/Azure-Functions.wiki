@@ -1,3 +1,5 @@
+### Note: This guide is now obsolete. See the [official documentation](https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring).
+
 # Welcome!
 
 This guide will provide some instructions on how to get started with turning on Application Insights integration with Azure Functions. 

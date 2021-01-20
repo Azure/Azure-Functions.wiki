@@ -1,3 +1,5 @@
+> ⚠️ Outdated documentation. Please see official Microsoft documentation on [hosting options](https://docs.microsoft.com/en-us/azure/azure-functions/functions-scale) deployment methods including enabling ["run from package"](https://docs.microsoft.com/en-us/azure/azure-functions/run-functions-from-deployment-package)
+
 Azure Functions **v2** consists of **2 main components**: an open source runtime, and a hosting component. 
 
 The runtime component defines the programming model and does the loading and invocation of these functions. The hosting component on Azure facilitates running those functions in the cloud either in a Consumption Plan or a Dedicated Plan.

@@ -2,6 +2,8 @@
 
 To try out the Azure Functions .NET 6.0 early preview, you need to use Azure Functions Core Tools V4 preview to create, run, and deploy your project. You can use Visual Studio or Visual Studio Code to edit your project.
 
+For more details about this early preview and limitations, see our [announcement blog post](https://aka.ms/functions-dotnet6earlypreview).
+
 ## Install Azure Functions Core Tools V4 preview
 
 Azure Functions Core Tools currently does not support side-by-side installation of multiple versions. To test out the Azure Functions early preview for .NET 6.0, you must uninstall previous versions of Core Tools before installing Core Tools V4 preview using npm.

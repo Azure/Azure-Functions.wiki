@@ -68,6 +68,8 @@ Check the deployment output for the URL to test your app.
 
 .NET isolated is a new programming model introduced for .NET functions. It currently supports .NET 5 in production. It also works with .NET 6 and Azure Functions V4 preview.
 
+> Note: Currently you need both the .NET Core 3.1 and .NET 6.0 SDKs installed to build isolated function apps. You only need .NET 6.0 to run the apps.
+
 1. In a new folder, initialize a project.
     ```bash
     func init --worker-runtime dotnet-isolated

@@ -1,5 +1,5 @@
 
-### Windows GA deployment progress
+### GA deployment progress
 
 Azure Functions 4.0 is generally available in all regions on Linux.
 

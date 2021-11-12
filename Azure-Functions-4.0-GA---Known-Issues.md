@@ -1,9 +1,7 @@
 
 ### GA deployment progress
 
-Azure Functions 4.0 is generally available in all regions on Linux.
-
-For Windows, deployment is underway and is expected to complete by the end of the week. We’ll update this page as the rollout progresses.
+Azure Functions 4.0 is generally available in all regions on Windows and Linux!
 
 
 ### Linux Consumption app publishing issues
